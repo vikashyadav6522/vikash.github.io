@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vikash Yadav | Frontend Developer</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,Tahoma,sans-serif}
+    body{background:#f5f7fb;color:#1f2937}
+    a{text-decoration:none;color:inherit}
+
+    /* HEADER */
+    header{
+      background:linear-gradient(120deg,#111827,#1f2937,#2563eb);
+      color:#fff;padding:70px 20px
+    }
+    .container{max-width:1100px;margin:auto}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+    .hero h1{font-size:42px;margin-bottom:10px}
+    .hero h1 span{color:#93c5fd}
+    .hero p{font-size:18px;opacity:.95;line-height:1.6}
+    .cta{margin-top:25px}
+    .btn{
+      display:inline-block;background:#2563eb;color:#fff;
+      padding:12px 22px;border-radius:8px;font-weight:600;margin-right:10px
+    }
+    .btn.outline{background:transparent;border:2px solid #93c5fd}
+
+    .hero img{
+      width:220px;height:220px;border-radius:50%;object-fit:cover;
+      border:6px solid rgba(255,255,255,.4);justify-self:center
+    }
+
+    /* SECTIONS */
+    section{padding:70px 20px}
+    section h2{
+      font-size:28px;margin-bottom:20px;
+      color:#111827
+    }
+
+    /* ABOUT */
+    .about p{max-width:800px;line-height:1.8;color:#374151}
+
+    /* SKILLS */
+    .skills-grid{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px
+    }
+    .skill{
+      background:#fff;padding:18px;border-radius:12px;
+      box-shadow:0 8px 20px rgba(0,0,0,.08);
+      font-weight:600
+    }
+
+    /* PROJECTS */
+    .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:25px}
+    .project{
+      background:#fff;border-radius:14px;padding:22px;
+      box-shadow:0 10px 25px rgba(0,0,0,.1)
+    }
+    .project h3{margin-bottom:8px}
+    .project p{color:#4b5563;line-height:1.6}
+
+    /* CONTACT */
+    .contact{
+      background:#111827;color:#fff;text-align:center
+    }
+    .contact a{color:#93c5fd;font-weight:600}
+    .contact p{margin:10px 0}
+
+    footer{
+      background:#020617;color:#9ca3af;text-align:center;
+      padding:18px;font-size:14px
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr;text-align:center}
+      .hero img{order:-1}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container hero">
+    <div>
+      <h1>Hi, I'm <span>Vikash Yadav</span></h1>
+      <p>
+        Frontend Developer & B.Tech CSE Student focused on building clean,
+        responsive and company-ready web interfaces.
+      </p>
+      <div class="cta">
+<a class="btn outline" href="#projects">What I Can Do</a>
+<a class="btn outline" href="#projects">Education</a>
+      
+      </div>
+    </div>
+    <img src="vikash pp.jpg" alt="Vikash Yadav">
+  </div>
+</header>
+
+<section class="about container">
+  <h2>Professional Summary</h2>
+  <p>
+    I am a Computer Science Engineering student with hands-on experience in
+    HTML, CSS and basic JavaScript. I focus on writing clean code, creating
+    responsive layouts and continuously improving my frontend skills to meet
+    industry standards.Along with frontend development, I actively work on improving my problem-solving skills and continuously learn new technologies to stay aligned with industry standards. I am highly motivated, quick to learn, and eager to apply my skills in real-world projects, internships, or entry-level roles where I can grow as a professional developer and contribute to the success of the organization.
+  </p>
+</section>
+
+<section class="container">
+  <h2>Core Skills</h2>
+  <div class="skills-grid">
+    <div class="skill">HTML5 & Semantic Markup</div>
+    <div class="skill">CSS3 & Responsive Design</div>
+    <div class="skill">JavaScript (Basics)</div>
+    <div class="skill">C Programming</div>
+    <div class="skill">Python (Beginner)</div>
+    <div class="skill">Git & GitHub Basics</div>
+  </div>
+</section>
+
+<section id="projects" class="container">
+  <h2>What I Can Do</h2>
+  <div class="projects-grid">
+    <div class="project">
+      <h3>Responsive Website Development</h3>
+      <p>
+        I design and develop clean, responsive websites that work smoothly
+        across desktop, tablet and mobile devices using HTML and CSS.
+      </p>
+    </div>
+    <div class="project">
+      <h3>Frontend UI Implementation</h3>
+      <p>
+        I convert simple ideas and designs into user‑friendly frontend layouts
+        with proper structure, readability and modern UI practices.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <h2>Education</h2>
+  <div class="projects-grid">
+    <div class="project">
+      <h3>Bachelor of Technology (B.Tech)</h3>
+      <p>
+        Computer Science Engineering<br>
+        Currently Pursuing (Undergraduate)
+      </p>
+    </div>
+    <div class="project">
+      <h3>Senior Secondary (12th)</h3>
+      <p>
+        Science Stream(Cbse)<br>
+        Completed
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <h2>Certifications & Job Simulations</h2>
+  <div class="projects-grid">
+
+    <div class="project">
+      <h3>Cybersecurity Analyst Job Simulation – TATA</h3>
+      <p>
+        Issued by Forage | November 2025<br>
+        Skills: IAM Fundamentals, IAM Strategy, Custom IAM Solutions, Platform Integration
+      </p>
+    </div>
+       <div class="project">
+      <h3>Introduction to Prompt Engineering with GitHub Copilot – Microsoft</h3>
+      <p>
+        Issued by Forage | November 2025<br>
+        
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Software Engineering Job Simulation – JPMorgan Chase & Co.</h3>
+      <p>
+        Issued by Forage | November 2025<br>
+        Skills: Project Setup, Kafka Integration, H2 Database, REST API Integration
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Solutions Architecture Job Simulation – AWS</h3>
+      <p>
+        Issued by Forage | December 2025<br>
+        Skills: Designing Scalable Cloud Hosting Architecture
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Technology Job Simulation – Deloitte</h3>
+      <p>
+        Issued by Forage | November 2025<br>
+        Skills: Coding, Development Fundamentals
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Introduction to Prompt Engineering with GitHub Copilot</h3>
+      <p>
+        Microsoft Certification | November 2025<br>
+        Focused on AI-assisted development and prompt design
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <h2>Contact & Availability</h2>
+    <p>📧 Email: <a href="mailto:vikashydv6522@gmail.com">vikashydv6522@gmail.com</a></p>
+    <p>📱 Mobile: <a href="tel:+91 7458997751">+91 7458997751</a></p>
+    <p>💼 LinkedIn: <a href="https//:www.linkedin.com/in/
+vikash-yadav-668020368
+" target="_blank">
+vikash-yadav-668020368
+</a></p>
+    <p>📍 Ghazipur,Uttar Pradesh, India</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Vikash Yadav · Frontend Developer Portfolio
+</footer>
+
+</body>
+</html>
